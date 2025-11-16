@@ -221,7 +221,7 @@ function App() {
                 Hi, I'm <span className="gradient-text">Dinisha!</span>
               </h1>
               <p className="hero-subtitle" data-testid="hero-subtitle">
-                UI Designer & Frontend Developer
+                UI/UX Designer & Frontend Developer
               </p>
               <p className="hero-description" data-testid="hero-description">
                 I craft beautiful, functional digital experiences that blend creativity with technical excellence.
