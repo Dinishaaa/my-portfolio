@@ -412,9 +412,10 @@ function App() {
                 <Github className="w-5 h-5" />
               </a>
             </div>
-            <button className="btn-gradient" data-testid="hire-me-btn">
-              Hire me
-            </button>
+            {/* <button className="btn-gradient" data-testid="hire-me-btn">
+              Let's get connected
+            </button> */}
+            <p> Let's get connected</p>
           </div>
           <div className="footer-bottom">
             <p>© 2025 Dinisha. All rights reserved.</p>
